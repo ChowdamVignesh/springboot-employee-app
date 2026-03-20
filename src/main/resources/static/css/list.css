@@ -1,0 +1,101 @@
+/* Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Body */
+body {
+	font-family: Arial, sans-serif;
+	background: #f4f6f9;
+	padding: 30px;
+}
+
+/* Heading */
+h2 {
+	text-align: center;
+	margin-bottom: 20px;
+	color: #333;
+}
+
+/* Add Button */
+a {
+	text-decoration: none;
+}
+
+a[href="/add"] {
+	display: inline-block;
+	margin-bottom: 15px;
+	padding: 10px 15px;
+	background-color: #28a745;
+	color: white;
+	border-radius: 5px;
+	font-weight: bold;
+}
+
+a[href="/add"]:hover {
+	background-color: #218838;
+}
+
+/* Table */
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background: white;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+th {
+	background-color: #007bff;
+	color: white;
+	padding: 12px;
+	text-align: center;
+}
+
+/* Table Rows */
+td {
+	padding: 10px;
+	text-align: center;
+	border-bottom: 1px solid #ddd;
+}
+
+/* Zebra Effect */
+tr:nth-child(even) {
+	background-color: #f2f2f2;
+}
+
+/* Hover Effect */
+tr:hover {
+	background-color: #e9f5ff;
+}
+
+/* Action Links */
+td a {
+	padding: 5px 8px;
+	border-radius: 4px;
+	font-size: 13px;
+	color: white;
+}
+
+/* View */
+td a[href*="view"] {
+	background-color: #17a2b8;
+}
+
+/* Edit */
+td a[href*="edit"] {
+	background-color: #ffc107;
+	color: black;
+}
+
+/* Delete */
+td a[href*="delete"] {
+	background-color: #dc3545;
+}
+
+/* Hover Effects */
+td a:hover {
+	opacity: 0.8;
+}

@@ -9,14 +9,15 @@
 body {
 	font-family: Arial, sans-serif;
 	background: #f4f6f9;
-	padding: 30px;
+	padding: 15px; /* reduced for mobile */
 }
 
 /* Heading */
 h2 {
 	text-align: center;
-	margin-bottom: 20px;
+	margin-bottom: 15px;
 	color: #333;
+	font-size: 20px;
 }
 
 /* Add Button */
@@ -25,17 +26,26 @@ a {
 }
 
 a[href="/add"] {
-	display: inline-block;
+	display: block; /* full width for mobile */
+	width: 100%;
+	text-align: center;
 	margin-bottom: 15px;
-	padding: 10px 15px;
+	padding: 12px;
 	background-color: #28a745;
 	color: white;
 	border-radius: 5px;
 	font-weight: bold;
+	font-size: 14px;
 }
 
 a[href="/add"]:hover {
 	background-color: #218838;
+}
+
+/* Table Wrapper (important for mobile scroll) */
+.table-container {
+	width: 100%;
+	overflow-x: auto;
 }
 
 /* Table */
@@ -44,19 +54,22 @@ table {
 	border-collapse: collapse;
 	background: white;
 	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	min-width: 600px; /* prevents breaking layout */
 }
 
 /* Table Header */
 th {
 	background-color: #007bff;
 	color: white;
-	padding: 12px;
+	padding: 8px;
+	font-size: 12px;
 	text-align: center;
 }
 
 /* Table Rows */
 td {
-	padding: 10px;
+	padding: 8px;
+	font-size: 12px;
 	text-align: center;
 	border-bottom: 1px solid #ddd;
 }
@@ -73,9 +86,11 @@ tr:hover {
 
 /* Action Links */
 td a {
-	padding: 5px 8px;
+	display: inline-block;
+	margin: 2px;
+	padding: 5px 6px;
 	border-radius: 4px;
-	font-size: 13px;
+	font-size: 11px;
 	color: white;
 }
 
@@ -98,4 +113,20 @@ td a[href*="delete"] {
 /* Hover Effects */
 td a:hover {
 	opacity: 0.8;
+}
+
+/* Responsive Breakpoint */
+@media (max-width: 768px) {
+	body {
+		padding: 10px;
+	}
+
+	h2 {
+		font-size: 18px;
+	}
+
+	th, td {
+		font-size: 11px;
+		padding: 6px;
+	}
 }

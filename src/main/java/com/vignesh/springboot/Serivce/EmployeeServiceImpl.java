@@ -20,7 +20,7 @@ public class EmployeeServiceImpl implements EmployeeSerive {
 		return employeeRepository.save(employee);
 	}
 
-	@Override
+	@Override 
 	public Employee updateEmp(Employee employee) {
 		return employeeRepository.save(employee);
 	}
